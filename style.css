@@ -113,7 +113,7 @@ footer a:hover { color: #fff; }
   .hero h1 { font-size: 32px; }
   .hero p.lead { font-size: 16px; }
   .nav { gap: 14px; }
-  .nav a.hide-s { display: none; }
+  .nav .hide-s { display: none; }
   .glance { grid-template-columns: 1fr; }
   section { padding: 22px 18px; }
   .data thead { display: none; }
